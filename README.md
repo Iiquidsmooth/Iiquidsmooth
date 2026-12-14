@@ -7,5 +7,6 @@
   <p align="middle">
 ꒰ ๑𓏪𓈒 ᵃ໖ᵉ̳༷۫รඏ⩋𖾝꙼ᩚ ͜⁔̫ ͡ᩍ
 
+[ㅤ](https://reveried.atabook.org/) [ㅤ](https://mapiclings.straw.page/) [ㅤ](https://pronouns.cc/@paralIelismduo)
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
