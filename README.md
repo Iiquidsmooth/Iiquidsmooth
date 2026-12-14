@@ -1,4 +1,7 @@
-wip wip wip
+<p align="middle">
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/2a337bae-c764-4e10-ab88-b068c7e69b52" />
+<p align="middle">
+i killed the view counter by accident.
 
 <details>
       <summary> oomfies </summary>
