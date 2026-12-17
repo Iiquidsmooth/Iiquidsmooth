@@ -13,7 +13,7 @@
   <p align="middle">
 ꒰ ๑𓏪𓈒 ᵃ໖ᵉ̳༷۫รඏ⩋𖾝꙼ᩚ ͜⁔̫ ͡ᩍ
 <p align="middle">
-𝗲ꜱ𝗍𝗽 ꜱ𝗽 / ꜱ𝛐 847 8ω7
+𝗲ꜱ𝗍𝗷 ꜱ𝗽/ꜱ𝛐 361 3ω4
 
 [ㅤ](https://reveried.atabook.org/) [ㅤ](https://mapiclings.straw.page/) [ㅤ](https://pronouns.cc/@paralIelismduo)
 
