@@ -16,6 +16,9 @@
 <p align="middle">
 𝗲ꜱ𝗍𝗷 ꜱ𝗽/ꜱ𝛐 361 3ω4
 
+<p align="middle">
+ㅤ 𝑐ℓı̊𝑐𝗄ㅤოყㅤℓı̊ᥒ𝗄ຣㅤ
+ 
 [ㅤ](https://reveried.atabook.org/) [ㅤ](https://mapiclings.straw.page/) [ㅤ](https://pronouns.cc/@paralIelismduo)
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
