@@ -17,8 +17,8 @@
 𝗲ꜱ𝗍𝗷 ꜱ𝗽/ꜱ𝛐 361 3ω4
 
 <p align="middle">
-ㅤ 𝑐ℓı̊𝑐𝗄ㅤოყㅤℓı̊ᥒ𝗄ຣㅤ
+ㅤ <a href="https://watos1876.atabook.org/">𝑐</a>ℓı̊𝑐𝗄ㅤ<a href="https://mapiclings.straw.page/">ო</a>ყㅤ<a href="https://pronouns.cc/@paralIelismduo">ℓ</a>ı̊ᥒ𝗄ຣㅤ
  
-[ㅤ](https://reveried.atabook.org/) [ㅤ](https://mapiclings.straw.page/) [ㅤ](https://pronouns.cc/@paralIelismduo)
+    
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
